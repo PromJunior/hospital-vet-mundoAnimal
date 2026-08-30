@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Veterinario Mundo Animal",
+  "description": "Hospital Veterinario Mundo Animal - Sede El Milagro en Huanchaco. Consultas, tratamientos, diagnóstico y urgencias veterinarias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
